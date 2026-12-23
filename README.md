@@ -1,25 +1,26 @@
-<h1 align="center">🚀 LinkStack (v2.0.0)</h1>
+<h1 align="center"> LinkStack (v2.0.0)</h1>
 
 <p align="center">
-  <a href="https://github.com/muhammad-fiaz/links/stargazers">
-    <img src="https://img.shields.io/github/stars/muhammad-fiaz/links?style=for-the-badge" alt="GitHub Stars"/>
-  </a>
-  <a href="https://github.com/muhammad-fiaz/links/network/members">
-    <img src="https://img.shields.io/github/forks/muhammad-fiaz/links?style=for-the-badge" alt="GitHub Forks"/>
-  </a>
-  <a href="https://github.com/muhammad-fiaz/links/issues">
-    <img src="https://img.shields.io/github/issues/muhammad-fiaz/links?style=for-the-badge" alt="Issues"/>
-  </a>
-  <a href="https://github.com/muhammad-fiaz/links/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/muhammad-fiaz/links?style=for-the-badge" alt="License"/>
-  </a>
-  <a href="https://github.com/muhammad-fiaz/links/commits/main">
-    <img src="https://img.shields.io/github/last-commit/muhammad-fiaz/links?style=for-the-badge" alt="Last Commit"/>
-  </a>
+ <a href="https://github.com/muhammad-fiaz/links/stargazers">
+ <img src="https://img.shields.io/github/stars/muhammad-fiaz/links?style=for-the-badge" alt="GitHub Stars"/>
+ </a>
+ <a href="https://github.com/muhammad-fiaz/links/network/members">
+ <img src="https://img.shields.io/github/forks/muhammad-fiaz/links?style=for-the-badge" alt="GitHub Forks"/>
+ </a>
+ <a href="https://github.com/muhammad-fiaz/links/issues">
+ <img src="https://img.shields.io/github/issues/muhammad-fiaz/links?style=for-the-badge" alt="Issues"/>
+ </a>
+ <a href="https://github.com/muhammad-fiaz/links/blob/main/LICENSE">
+ <img src="https://img.shields.io/github/license/muhammad-fiaz/links?style=for-the-badge" alt="License"/>
+ </a>
+ <a href="https://github.com/muhammad-fiaz/links/commits/main">
+ <img src="https://img.shields.io/github/last-commit/muhammad-fiaz/links?style=for-the-badge" alt="Last Commit"/>
+ </a>
 </p>
 
 <p align="center">
-  <img src="./public/og.png" alt="Muhammad Fiaz links preview" width="700"/>
+ <img src="./public/og.png" alt="Muhammad Fiaz links preview" width="700"/>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 </p>
 
 Production-ready link-in-bio page built with Astro 7, React 19, TypeScript, Tailwind CSS 4, and shadcn/ui.
@@ -85,16 +86,16 @@ Above the `lg` breakpoint the page uses a split layout: a sticky profile panel s
 
 ```text
 src/
-  components/          # Astro UI + islands/ for hydrated components
-  data/                # Profile, links, FAQ, and icon paths
-  types/               # Shared TypeScript types
-  validations/         # Zod schemas
-  layouts/             # Base HTML/SEO shell
-  pages/               # Routes and build-time endpoints (links.json, faq.json, llms.txt)
-  scripts/             # Typed browser script for WebMCP tools
-  stores/              # Zustand theme state
-  styles/              # Tailwind v4 theme tokens and base styles
-  site.config.ts       # Site URL, base path, repository metadata
+ components/ # Astro UI + islands/ for hydrated components
+ data/ # Profile, links, FAQ, and icon paths
+ types/ # Shared TypeScript types
+ validations/ # Zod schemas
+ layouts/ # Base HTML/SEO shell
+ pages/ # Routes and build-time endpoints (links.json, faq.json, llms.txt)
+ scripts/ # Typed browser script for WebMCP tools
+ stores/ # Zustand theme state
+ styles/ # Tailwind v4 theme tokens and base styles
+ site.config.ts # Site URL, base path, repository metadata
 public/                # Icons, OG image, manifest, and robots.txt
 ```
 
@@ -123,7 +124,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull r
 - [Open an issue](https://github.com/muhammad-fiaz/links/issues)
 - [Submit a pull request](https://github.com/muhammad-fiaz/links/pulls)
 
-## Support
+## Community
 
 If this project helped you, please star the repository:
 
@@ -132,3 +133,7 @@ https://github.com/muhammad-fiaz/links
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE).
+
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
